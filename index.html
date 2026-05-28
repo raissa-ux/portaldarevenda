@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal da Revenda | G30 - Painel de Evolução</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fontes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0c0a09; /* Preto de fundo (Stone 950) */
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #1c1917;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #78716c;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="text-zinc-200 antialiased custom-scrollbar">
+
+    <!-- HEADER / LOGO BAR -->
+    <header class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Parceria -->
+                <div class="flex items-center space-x-3">
+                    <div class="h-11 w-11 bg-red-600 rounded-lg flex items-center justify-center text-white font-black text-2xl shadow-lg shadow-red-900/30">
+                        G
+                    </div>
+                    <div>
+                        <h1 class="text-lg font-extrabold text-white leading-tight uppercase tracking-wider">Portal da Revenda</h1>
+                        <p class="text-xs text-red-500 font-bold tracking-widest uppercase">Parceria de Aceleração G30</p>
+                    </div>
+                </div>
+                <!-- Crachá de Status -->
+                <div class="flex items-center space-x-4">
+                    <div class="hidden sm:block text-right">
+                        <span class="text-[10px] text-zinc-500 block uppercase font-bold tracking-wider">Piloto do Negócio:</span>
+                        <span class="text-sm font-bold text-zinc-100">Paulo Sergio</span>
+                    </div>
+                    <div class="hidden sm:block h-8 w-px bg-zinc-800"></div>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-red-650/10 text-red-500 border border-red-500/20">
+                        <span class="w-2 h-2 mr-1.5 bg-red-650 bg-red-600 rounded-full animate-ping"></span> Programa G30 Ativo
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- RESUMO PRINCIPAL COM FOCO EM VALOR E RETENÇÃO -->
+        <section class="bg-gradient-to-br from-zinc-900 via-zinc-950 to-black rounded-3xl p-6 sm:p-10 border border-zinc-800 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-red-600/5 rounded-full filter blur-3xl"></div>
+            
+            <div class="relative z-10 max-w-5xl">
+                <span class="bg-red-600/10 text-red-500 border border-red-600/30 text-xs font-black uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                    A Grande Virada de Chave
+                </span>
+                
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 leading-tight">
+                    Como a G30 transformou sua operação física em uma máquina de vendas CPF de alta margem
+                </h2>
+                
+                <p class="mt-4 text-zinc-400 text-sm sm:text-base leading-relaxed">
+                    Paulo, quando você iniciou sua jornada na G30 em janeiro de 2026, seu negócio operava no modelo de atacado tradicional (PJ): alta necessidade de capital de giro, dependência extrema de repasses e margens espremidas na casa de R$ 2.000 por carro. 
+                    <br><br>
+                    Nós entramos para <strong>mudar as regras do jogo</strong>. Em apenas 4 meses de parceria estruturada, nós desenhamos o caminho seguro para você vender diretamente ao cliente final (CPF) e capturar margens brutas de até <strong>R$ 8.500 por venda</strong>, utilizando parcerias de pátios de locadoras para alavancar seu estoque de forma ilimitada.
+                </p>
+
+                <!-- 3 Pilares do Diferencial da G30 -->
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5 hover:border-red-600/40 transition-all">
+                        <div class="text-2xl mb-2 text-red-600">🚀</div>
+                        <h4 class="font-bold text-white text-sm">O que fizemos diferente</h4>
+                        <p class="text-xs text-zinc-500 mt-1 leading-relaxed">Tiramos sua loja do absoluto zero nas redes sociais, estruturando anúncios profissionais de tráfego pago e instalando scripts focados no primeiro contato telefônico.</p>
+                    </div>
+                    <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5 hover:border-red-600/40 transition-all">
+                        <div class="text-2xl mb-2 text-red-600">🎯</div>
+                        <h4 class="font-bold text-white text-sm">Ganhos Consolidados</h4>
+                        <p class="text-xs text-zinc-500 mt-1 leading-relaxed">Sua equipe agora grava Provas Sociais espontâneas no fechamento de cada venda, gerando depoimentos de clientes que indicam seu Portal de olhos fechados.</p>
+                    </div>
+                    <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5 hover:border-red-600/40 transition-all">
+                        <div class="text-2xl mb-2 text-red-600">⚡</div>
+                        <h4 class="font-bold text-white text-sm">O Futuro Próximo</h4>
+                        <p class="text-xs text-zinc-500 mt-1 leading-relaxed">Agora, vamos quebrar o padrão "catálogo frio" do Instagram e humanizar os Stories diariamente para explodir suas taxas de conversão presenciais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: O EFEITO G30 (ANTES VS DEPOIS) -->
+        <section class="space-y-6">
+            <div class="text-center md:text-left">
+                <h3 class="text-2xl font-extrabold text-white tracking-tight uppercase">O Efeito G30 na Prática</h3>
+                <p class="text-xs text-zinc-500">Mapeamento claro de valor sobre a evolução da loja após nossa mentoria</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Card Antes da G30 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-zinc-800 text-zinc-400 font-extrabold text-xs px-4 py-1.5 rounded-bl-xl uppercase tracking-widest">
+                        Antes da G30
+                    </div>
+                    <h4 class="text-lg font-extrabold text-zinc-400 mb-6 flex items-center">
+                        <span class="mr-2 text-zinc-500">❌</span> Cenário Antigo (Baixo Retorno)
+                    </h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <span class="text-red-500 font-bold mt-0.5">✕</span>
+                            <div>
+                                <strong class="text-zinc-200 block text-xs">Vendas Focadas no Atacado B2B</strong>
+                                <span class="text-xs text-zinc-500 block">Pouca margem bruta por veículo, alto esforço financeiro para girar estoque de terceiros.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-red-500 font-bold mt-0.5">✕</span>
+                            <div>
+                                <strong class="text-zinc-200 block text-xs">Rede Social Inexistente</strong>
+                                <span class="text-xs text-zinc-500 block">Instagram sem identidade visual, sem vídeos e sem qualquer prova social de credibilidade.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-red-500 font-bold mt-0.5">✕</span>
+                            <div>
+                                <strong class="text-zinc-200 block text-xs">Atendimento de Leads Improvisado</strong>
+                                <span class="text-xs text-zinc-500 block">Tratamento de contatos inteiramente por chat frio do WhatsApp, sem nenhuma cadência de ligação ou resgate de leads.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card Com a G30 -->
+                <div class="bg-zinc-900 border border-red-600/30 rounded-2xl p-6 relative overflow-hidden shadow-xl shadow-red-950/10">
+                    <div class="absolute top-0 right-0 bg-red-600 text-white font-extrabold text-xs px-4 py-1.5 rounded-bl-xl uppercase tracking-widest">
+                        Com a G30
+                    </div>
+                    <h4 class="text-lg font-extrabold text-white mb-6 flex items-center">
+                        <span class="mr-2 text-red-500">🏆</span> Cenário de Alta Performance (Varejo)
+                    </h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+                            <div>
+                                <strong class="text-white block text-xs">Margens Brutais de CPF (Varejo)</strong>
+                                <span class="text-xs text-zinc-400 block">Lucros potencializados de até R$ 8.500 por unidade, com custo de estoque diluído via parcerias estratégicas.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+                            <div>
+                                <strong class="text-white block text-xs">Gravação Ativa de Prova Social</strong>
+                                <span class="text-xs text-zinc-400 block">Vídeos reais de entrega de chaves com os clientes finais sendo capturados para gerar autoridade imediata.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+                            <div>
+                                <strong class="text-white block text-xs">Método MAPA de Captação e Atração</strong>
+                                <span class="text-xs text-zinc-400 block">Uso sistemático do script de primeiro contato, priorizando ligações rápidas de 3 minutos para agendar visitas presenciais.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: DIAGNÓSTICO DE EVOLUÇÃO (GRÁFICOS SIMPLES DE PORCENTAGEM) -->
+        <section class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-6">
+            <div>
+                <h3 class="text-xl font-extrabold text-white uppercase">Maturidade & Progresso do Portal</h3>
+                <p class="text-xs text-zinc-500">Entenda de forma clara quais processos já evoluíram e onde precisamos focar agora</p>
+            </div>
+
+            <div class="space-y-5 max-w-4xl">
+                <!-- Barra de Progresso 1 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1">
+                        <span>Anúncios & Tráfego Pago (Marco Antônio)</span>
+                        <span class="text-red-500">75% - Evoluído</span>
+                    </div>
+                    <div class="w-full bg-zinc-800 h-3 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-red-650 to-red-600 bg-red-600 h-3 rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <!-- Barra de Progresso 2 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1">
+                        <span>Captação de Prova Social (Gravação de Handovers)</span>
+                        <span class="text-red-500">60% - Evoluído</span>
+                    </div>
+                    <div class="w-full bg-zinc-800 h-3 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-red-650 to-red-600 bg-red-600 h-3 rounded-full" style="width: 60%"></div>
+                    </div>
+                </div>
+
+                <!-- Barra de Progresso 3 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1">
+                        <span>Atendimento Inbound & Contato Comercial (Daniel)</span>
+                        <span class="text-amber-500">45% - Em Progresso</span>
+                    </div>
+                    <div class="w-full bg-zinc-800 h-3 rounded-full overflow-hidden">
+                        <div class="bg-amber-500 h-3 rounded-full" style="width: 45%"></div>
+                    </div>
+                </div>
+
+                <!-- Barra de Progresso 4 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1">
+                        <span>Humanização dos Stories no Instagram (Gargalo Atual)</span>
+                        <span class="text-red-400 animate-pulse">20% - Baixa Evolução</span>
+                    </div>
+                    <div class="w-full bg-zinc-800 h-3 rounded-full overflow-hidden">
+                        <div class="bg-red-800 h-3 rounded-full" style="width: 20%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box explicativo -->
+            <div class="p-4 bg-zinc-950 rounded-xl border border-zinc-800 text-xs text-zinc-400 leading-relaxed flex items-start space-x-3">
+                <span class="text-red-500 font-bold text-base">⚠️</span>
+                <div>
+                    <strong>Diagnóstico Geral:</strong> O time do Portal da Revenda já superou o medo de gravar as entregas de chaves dos carros (Parabéns!). No entanto, o Instagram ainda está muito superficial e "frio". Postar apenas fotos estáticas do estoque das locadoras faz o perfil parecer um catálogo genérico de vendas de terceiros. A <strong>humanização dos Stories</strong> diários de Daniel e Paulo Sergio é o nosso foco emergencial.
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: PLANILHA COMERCIAL DO FUNIL (DADOS E PLANILHAS) -->
+        <section class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+                <div>
+                    <h3 class="text-xl font-extrabold text-white uppercase">Planilha Comercial Interativa</h3>
+                    <p class="text-xs text-zinc-500">Simule ou preencha as métricas semanais do funil de vendas para calcular as taxas de conversão automáticas</p>
+                </div>
+                <button onclick="resetSpreadsheet()" class="mt-4 md:mt-0 text-[11px] bg-zinc-800 hover:bg-zinc-700 text-white font-bold px-3 py-2 rounded-lg transition-all border border-zinc-700">
+                    Limpar Simulação / Resetar
+                </button>
+            </div>
+
+            <!-- Interface de Tabela Comercial -->
+            <div class="overflow-x-auto custom-scrollbar border border-zinc-850 rounded-xl">
+                <table class="w-full text-left border-collapse text-xs">
+                    <thead>
+                        <tr class="bg-zinc-950 text-zinc-400 border-b border-zinc-850">
+                            <th class="p-3 font-semibold border-r border-zinc-850">Período Semanal</th>
+                            <th class="p-3 font-semibold border-r border-zinc-850 text-red-500 bg-red-950/10">1. Leads de CPF</th>
+                            <th class="p-3 font-semibold border-r border-zinc-850">2. Ligações</th>
+                            <th class="p-3 font-semibold border-r border-zinc-850">3. Contatos Reais</th>
+                            <th class="p-3 font-semibold border-r border-zinc-850 text-amber-500 bg-amber-950/10">4. Agendamentos</th>
+                            <th class="p-3 font-semibold border-r border-zinc-850">5. Comparecimentos</th>
+                            <th class="p-3 font-semibold text-emerald-500 bg-emerald-950/10">6. Vendas CPF</th>
+                        </tr>
+                    </thead>
+                    <tbody id="spreadsheet-body">
+                        <!-- S1 -->
+                        <tr class="border-b border-zinc-850 hover:bg-zinc-850/30 transition-all">
+                            <td class="p-3 font-bold border-r border-zinc-850 text-zinc-300">Semana 1</td>
+                            <td class="p-2 border-r border-zinc-850 bg-red-950/5"><input type="number" id="leads-s1" value="100" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="calls-s1" value="80" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="contacts-s1" value="50" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850 bg-amber-500/5"><input type="number" id="bookings-s1" value="15" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="attendance-s1" value="10" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 bg-emerald-500/5"><input type="number" id="sales-s1" value="4" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-bold text-emerald-400 border-none focus:outline-none focus:ring-1 focus:ring-emerald-500 p-1 rounded"></td>
+                        </tr>
+                        <!-- S2 -->
+                        <tr class="border-b border-zinc-850 hover:bg-zinc-850/30 transition-all">
+                            <td class="p-3 font-bold border-r border-zinc-850 text-zinc-300">Semana 2</td>
+                            <td class="p-2 border-r border-zinc-850 bg-red-950/5"><input type="number" id="leads-s2" value="120" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="calls-s2" value="95" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="contacts-s2" value="62" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850 bg-amber-500/5"><input type="number" id="bookings-s2" value="22" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="attendance-s2" value="14" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 bg-emerald-500/5"><input type="number" id="sales-s2" value="6" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-bold text-emerald-400 border-none focus:outline-none focus:ring-1 focus:ring-emerald-500 p-1 rounded"></td>
+                        </tr>
+                        <!-- S3 -->
+                        <tr class="border-b border-zinc-850 hover:bg-zinc-850/30 transition-all">
+                            <td class="p-3 font-bold border-r border-zinc-850 text-zinc-300">Semana 3</td>
+                            <td class="p-2 border-r border-zinc-850 bg-red-950/5"><input type="number" id="leads-s3" value="110" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="calls-s3" value="90" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="contacts-s3" value="55" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850 bg-amber-500/5"><input type="number" id="bookings-s3" value="18" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 border-r border-zinc-850"><input type="number" id="attendance-s3" value="11" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-semibold border-none focus:outline-none focus:ring-1 focus:ring-red-600 p-1 rounded text-white"></td>
+                            <td class="p-2 bg-emerald-500/5"><input type="number" id="sales-s3" value="5" oninput="calculateSpreadsheet()" class="w-full bg-transparent font-bold text-emerald-400 border-none focus:outline-none focus:ring-1 focus:ring-emerald-500 p-1 rounded"></td>
+                        </tr>
+                        <!-- Totais -->
+                        <tr class="bg-zinc-950 font-bold border-t border-zinc-800">
+                            <td class="p-3 border-r border-zinc-850 text-white">Total Acumulado</td>
+                            <td id="total-leads" class="p-3 border-r border-zinc-850 text-red-500 bg-red-950/10">330</td>
+                            <td id="total-calls" class="p-3 border-r border-zinc-850 text-zinc-300">265</td>
+                            <td id="total-contacts" class="p-3 border-r border-zinc-850 text-zinc-300">167</td>
+                            <td id="total-bookings" class="p-3 border-r border-zinc-850 text-amber-500 bg-amber-950/10">55</td>
+                            <td id="total-attendance" class="p-3 border-r border-zinc-850 text-zinc-300">35</td>
+                            <td id="total-sales" class="p-3 text-emerald-400 bg-emerald-500/10">15</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Porcentagens de Conversão Automáticas -->
+            <div class="pt-4">
+                <h4 class="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-3">Eficiência Comercial Calculada:</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 text-center">
+                        <span class="text-xs font-semibold text-zinc-500 block">Ligações vs Contatos</span>
+                        <span id="rate-contact" class="block text-2xl font-black text-red-500 mt-1">63%</span>
+                        <span class="text-[10px] text-zinc-500 block mt-1">Contato Efetivo Comercial</span>
+                    </div>
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 text-center">
+                        <span class="text-xs font-semibold text-zinc-500 block">Contatos vs Agendados</span>
+                        <span id="rate-booking" class="block text-2xl font-black text-amber-500 mt-1">32.9%</span>
+                        <span class="text-[10px] text-zinc-500 block mt-1">Conversão para Agendamento</span>
+                    </div>
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 text-center">
+                        <span class="text-xs font-semibold text-zinc-500 block">Comparecimento ("Show-up")</span>
+                        <span id="rate-attendance" class="block text-2xl font-black text-zinc-300 mt-1">63.6%</span>
+                        <span class="text-[10px] text-zinc-500 block mt-1">Show-up Físico na Loja</span>
+                    </div>
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 text-center">
+                        <span class="text-xs font-semibold text-zinc-500 block">Vendas Presenciais</span>
+                        <span id="rate-sales" class="block text-2xl font-black text-emerald-500 mt-1">42.9%</span>
+                        <span class="text-[10px] text-zinc-500 block mt-1">Conversão de Clientes na Loja</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resultados Financeiros com a G30 -->
+            <div class="p-6 bg-gradient-to-r from-red-600 to-red-800 text-white rounded-2xl flex flex-col md:flex-row justify-between items-center shadow-xl">
+                <div>
+                    <h4 class="text-xs font-black uppercase tracking-widest text-red-200">Faturamento Real Acumulado de Varejo (CPF)</h4>
+                    <p class="text-xs text-red-100 mt-1">Projeção considerando uma margem saudável de R$ 8.500 por venda líquida conquistada pelo programa G30.</p>
+                </div>
+                <div class="mt-4 md:mt-0 text-center md:text-right">
+                    <span id="estimated-revenue" class="text-3xl font-black text-white">R$ 127.500</span>
+                    <span class="text-xs block text-red-200 font-bold mt-1">Lucro Líquido Real</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: O PRÓXIMO PASSO - HUMANIZAÇÃO DOS STORIES -->
+        <section class="space-y-6">
+            <div>
+                <h3 class="text-2xl font-extrabold text-white tracking-tight uppercase">Plano de Ataque para o Instagram</h3>
+                <p class="text-xs text-zinc-500">Tirando o Portal da Revenda da superficialidade e conectando com o cliente no dia a dia</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Comparativo -->
+                <div class="lg:col-span-1 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 space-y-6">
+                    <h4 class="text-sm font-extrabold text-white uppercase tracking-wider">A Diferença dos Stories</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-red-950/20 border border-red-900/30 rounded-xl">
+                            <span class="text-[10px] bg-red-650/10 text-red-500 font-extrabold px-2 py-0.5 rounded uppercase">Cenário Frio (Catálogo)</span>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
+                                Apenas fotos estáticas de carros das locadoras com preços e opcionais. Sem rostos, sem áudio, sem energia. O cliente passa direto pelo Story.
+                            </p>
+                        </div>
+                        <div class="p-4 bg-emerald-950/20 border border-emerald-900/30 rounded-xl">
+                            <span class="text-[10px] bg-emerald-500/10 text-emerald-500 font-extrabold px-2 py-0.5 rounded uppercase">Cenário G30 (Humanizado)</span>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
+                                Paulo ou Daniel mostram os bastidores da cautelar, test drive do Voyage novo, o carro sendo higienizado ou conversando sobre financiamento. Gera conexão humana imediata!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scripts de Stories Rápidos -->
+                <div class="lg:col-span-2 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 space-y-6">
+                    <h4 class="text-sm font-extrabold text-white uppercase tracking-wider">Scripts Práticos Diários para Daniel e Paulo</h4>
+                    
+                    <div class="space-y-4">
+                        <!-- Script 1 -->
+                        <div class="p-4 bg-zinc-950 rounded-xl border border-zinc-800 flex flex-col sm:flex-row justify-between items-start gap-4">
+                            <div>
+                                <span class="bg-red-600/10 text-red-500 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase">Manhã - Despertar com Autoridade</span>
+                                <p class="text-xs text-zinc-300 mt-2 leading-relaxed font-medium">
+                                    "Bom dia! Daniel aqui no Portal da Revenda. Hoje o dia começou animado por aqui, estamos separando a documentação e fazendo a cautelar de dois novos veículos que entraram de frotas especiais. Acompanhem aí a qualidade..."
+                                </p>
+                            </div>
+                            <button onclick="copyToClipboard('script-morning-text')" class="text-xs text-red-500 hover:text-red-600 font-black whitespace-nowrap">
+                                Copiar Script
+                            </button>
+                            <span id="script-morning-text" class="hidden">"Bom dia! Daniel aqui no Portal da Revenda. Hoje o dia começou animado por aqui, estamos separando a documentação e fazendo a cautelar de dois novos veículos que entraram de frotas especiais. Acompanhem aí a qualidade..."</span>
+                        </div>
+
+                        <!-- Script 2 -->
+                        <div class="p-4 bg-zinc-950 rounded-xl border border-zinc-800 flex flex-col sm:flex-row justify-between items-start gap-4">
+                            <div>
+                                <span class="bg-red-600/10 text-red-500 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase">Tarde - Interatividade CPF</span>
+                                <p class="text-xs text-zinc-300 mt-2 leading-relaxed font-medium">
+                                    "Você sabia que o Voyage é o líder de economia para quem quer trabalhar de Uber em 2026? Se você quer saber o plano de entrada reduzida que nós conseguimos exclusivamente hoje para CPF, responde 'EU' aqui abaixo!"
+                                </p>
+                            </div>
+                            <button onclick="copyToClipboard('script-afternoon-text')" class="text-xs text-red-500 hover:text-red-600 font-black whitespace-nowrap">
+                                Copiar Script
+                            </button>
+                            <span id="script-afternoon-text" class="hidden">"Você sabia que o Voyage é o líder de economia para quem quer trabalhar de Uber em 2026? Se você quer saber o plano de entrada reduzida que nós conseguimos exclusivamente hoje para CPF, responde 'EU' aqui abaixo!"</span>
+                        </div>
+
+                        <!-- Script 3 -->
+                        <div class="p-4 bg-zinc-950 rounded-xl border border-zinc-800 flex flex-col sm:flex-row justify-between items-start gap-4">
+                            <div>
+                                <span class="bg-red-600/10 text-red-500 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase">Stories de Entrega - A Prova Social Real</span>
+                                <p class="text-xs text-zinc-300 mt-2 leading-relaxed font-medium">
+                                    "Olha só a felicidade do nosso grande parceiro que veio buscar seu Voyage hoje aqui! Conta pra galera rapidinho: como foi o atendimento aqui com a gente e o que achou das condições facilitadas no CPF?"
+                                </p>
+                            </div>
+                            <button onclick="copyToClipboard('script-handover-text')" class="text-xs text-red-500 hover:text-red-600 font-black whitespace-nowrap">
+                                Copiar Script
+                            </button>
+                            <span id="script-handover-text" class="hidden">"Olha só a felicidade do nosso grande parceiro que veio buscar seu Voyage hoje aqui! Conta pra galera rapidinho: como foi o atendimento aqui com a gente e o que achou das condições facilitadas no CPF?"</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-zinc-900 border-t border-zinc-800 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center space-y-2">
+            <p class="text-xs text-zinc-500">Portal da Revenda • Parceria Estratégica & Aceleração G30</p>
+            <p class="text-[10px] text-zinc-600">Desenvolvido sob metodologia exclusiva do Guga Gadelha. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JS Logic -->
+    <script>
+        // Função para Alternar Abas caso necessário no futuro. No momento é uma Single Page contínua
+        function switchTab(tabName) {
+            // Caso utilize abas no futuro
+        }
+
+        // Função de Cálculo da Planilha Comercial (Excel Style)
+        function calculateSpreadsheet() {
+            // S1 inputs
+            const leadsS1 = parseFloat(document.getElementById('leads-s1').value) || 0;
+            const callsS1 = parseFloat(document.getElementById('calls-s1').value) || 0;
+            const contactsS1 = parseFloat(document.getElementById('contacts-s1').value) || 0;
+            const bookingsS1 = parseFloat(document.getElementById('bookings-s1').value) || 0;
+            const attendanceS1 = parseFloat(document.getElementById('attendance-s1').value) || 0;
+            const salesS1 = parseFloat(document.getElementById('sales-s1').value) || 0;
+
+            // S2 inputs
+            const leadsS2 = parseFloat(document.getElementById('leads-s2').value) || 0;
+            const callsS2 = parseFloat(document.getElementById('calls-s2').value) || 0;
+            const contactsS2 = parseFloat(document.getElementById('contacts-s2').value) || 0;
+            const bookingsS2 = parseFloat(document.getElementById('bookings-s2').value) || 0;
+            const attendanceS2 = parseFloat(document.getElementById('attendance-s2').value) || 0;
+            const salesS2 = parseFloat(document.getElementById('sales-s2').value) || 0;
+
+            // S3 inputs
+            const leadsS3 = parseFloat(document.getElementById('leads-s3').value) || 0;
+            const callsS3 = parseFloat(document.getElementById('calls-s3').value) || 0;
+            const contactsS3 = parseFloat(document.getElementById('contacts-s3').value) || 0;
+            const bookingsS3 = parseFloat(document.getElementById('bookings-s3').value) || 0;
+            const attendanceS3 = parseFloat(document.getElementById('attendance-s3').value) || 0;
+            const salesS3 = parseFloat(document.getElementById('sales-s3').value) || 0;
+
+            // Totais
+            const totalLeads = leadsS1 + leadsS2 + leadsS3;
+            const totalCalls = callsS1 + callsS2 + callsS3;
+            const totalContacts = contactsS1 + contactsS2 + contactsS3;
+            const totalBookings = bookingsS1 + bookingsS2 + bookingsS3;
+            const totalAttendance = attendanceS1 + attendanceS2 + attendanceS3;
+            const totalSales = salesS1 + salesS2 + salesS3;
+
+            // Atualiza UI Totais
+            document.getElementById('total-leads').innerText = totalLeads;
+            document.getElementById('total-calls').innerText = totalCalls;
+            document.getElementById('total-contacts').innerText = totalContacts;
+            document.getElementById('total-bookings').innerText = totalBookings;
+            document.getElementById('total-attendance').innerText = totalAttendance;
+            document.getElementById('total-sales').innerText = totalSales;
+
+            // Conversões
+            const rateContact = totalCalls > 0 ? Math.round((totalContacts / totalCalls) * 100) : 0;
+            const rateBooking = totalContacts > 0 ? Math.round((totalBookings / totalContacts) * 100) : 0;
+            const rateAttendance = totalBookings > 0 ? Math.round((totalAttendance / totalBookings) * 100) : 0;
+            const rateSales = totalAttendance > 0 ? Math.round((totalSales / totalAttendance) * 100) : 0;
+
+            document.getElementById('rate-contact').innerText = rateContact + '%';
+            document.getElementById('rate-booking').innerText = rateBooking + '%';
+            document.getElementById('rate-attendance').innerText = rateAttendance + '%';
+            document.getElementById('rate-sales').innerText = rateSales + '%';
+
+            // Receita Real Líquida CPF (Média de R$ 8.500 por venda)
+            const marginPerCar = 8500;
+            const estimatedRevenue = totalSales * marginPerCar;
+            
+            document.getElementById('estimated-revenue').innerText = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 }).format(estimatedRevenue);
+        }
+
+        // Reset da Planilha
+        function resetSpreadsheet() {
+            const inputs = [
+                'leads-s1', 'calls-s1', 'contacts-s1', 'bookings-s1', 'attendance-s1', 'sales-s1',
+                'leads-s2', 'calls-s2', 'contacts-s2', 'bookings-s2', 'attendance-s2', 'sales-s2',
+                'leads-s3', 'calls-s3', 'contacts-s3', 'bookings-s3', 'attendance-s3', 'sales-s3'
+            ];
+            inputs.forEach(id => {
+                document.getElementById(id).value = 0;
+            });
+            calculateSpreadsheet();
+            showNotification("Todos os dados foram resetados para a simulação.");
+        }
+
+        // Função Copiar Roteiro
+        function copyToClipboard(elementId) {
+            const textToCopy = document.getElementById(elementId).innerText;
+            
+            const tempInput = document.createElement("textarea");
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showNotification("Roteiro copiado com sucesso!");
+        }
+
+        // Notificação Customizada
+        function showNotification(text) {
+            const notification = document.getElementById('notification');
+            const notifText = document.getElementById('notification-text');
+            
+            notifText.innerText = text;
+            
+            notification.classList.remove('translate-y-20', 'opacity-0');
+            notification.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                notification.classList.remove('translate-y-0', 'opacity-100');
+                notification.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+
+        // Carregamento Inicial
+        window.onload = function() {
+            calculateSpreadsheet();
+        };
+    </script>
+</body>
+</html>
